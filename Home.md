@@ -5,7 +5,7 @@ Chilinet is a lightweight demo network to try out Grafain and tools.
 
 * Basic [dashboard](../tree/master/cmd/grafainboard): http://board-chilinet.grafain.net
 * RPC endpoint: http://rpc-chilinet.grafain.net:26657
-* P2P endpoint: http://p2p-chilinet.grafain.net:26656
+* P2P endpoint: `f9744dde5b16e1f760333d2d3788ee96975bd467@p2p-chilinet.grafain.net:26656`
 
 ### GrafainCLI - command line client
 
