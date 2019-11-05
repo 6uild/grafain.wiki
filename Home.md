@@ -76,5 +76,6 @@ docker run -v ${WORK_DIR}:/tmhome  \
         node \
         --home /tmhome \
         --proxy_app="unix:///tmhome/app.sock" \
+        --p2p.persistent_peers="abb90111ef43e0d764b7ccdb7dbb81122da1dcde@p2p-chilinet.grafain.net:26656" \
         --p2p.seeds="abb90111ef43e0d764b7ccdb7dbb81122da1dcde@p2p-chilinet.grafain.net:26656"
 ```
