@@ -3,7 +3,7 @@ Welcome to the grafain wiki!
 ## Getting started with Chilinet 🌶
 Chilinet is a lightweight demo network to try out Grafain and tools.
 
-* Basic [dashboard](../tree/master/cmd/grafainboard): http://board-chilinet.grafain.net
+* Basic [dashboard](../tree/master/cmd/grafainboard): https://board-chilinet.grafain.net
 * RPC endpoint: https://rpc-chilinet.grafain.net
 * P2P endpoint: `f9744dde5b16e1f760333d2d3788ee96975bd467@p2p-chilinet.grafain.net:26656`
 
