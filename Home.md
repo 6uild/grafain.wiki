@@ -1,6 +1,7 @@
 Welcome to the grafain wiki!
 
-## Getting started with Chilinet 🌶
+## Getting started with ~~Chilinet 🌶~~
+🚧 Network currently down. (to save 💸, please ping me)
 Chilinet is a lightweight demo network to try out Grafain and tools.
 
 * Basic [dashboard](../tree/master/cmd/grafainboard): https://board-chilinet.grafain.net
